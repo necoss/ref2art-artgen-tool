@@ -1,0 +1,10 @@
+{
+  "id": "pixel-flashback",
+  "name": "Флешбэки",
+  "description": "Tense POV flashback: gun barrel sharp in focus, the figure holding it blurry and out of focus. 16:9.",
+  "stylePrompt": "POV looking up at a figure pointing a gun directly at the camera, the person holding the gun is completely blurry and out of focus, extreme depth of field, the gun barrel is in sharp focus, dark cinematic lighting, tense atmosphere, modern high-resolution pixel art, 2.5D, dramatic shadows. Unreal Engine 5 render style applied to pixel art.",
+  "size": "1536x1024",
+  "lockScene": true,
+  "defaultSubject": "POV from the ground, gun barrel filling the frame in sharp focus, shooter silhouetted and blurred",
+  "thumb": "thumb.png"
+}

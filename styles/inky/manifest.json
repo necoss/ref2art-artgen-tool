@@ -1,0 +1,7 @@
+{
+  "id": "inky",
+  "name": "Inky",
+  "description": "Thick hand-drawn outlines, simple flat-to-semi-rendered fills, whimsical rustic game-art look. Best for RPG icons, props, and character sheets.",
+  "stylePrompt": "Match the Inky style from the reference images exactly: thick dark hand-drawn outlines, simple flat or lightly shaded fills, slightly whimsical rustic game-illustration look, modest detail, readable silhouettes. Keep proportions and rendering consistent with the refs. Do not switch to photorealism, anime, or a different line style.",
+  "thumb": "refs/thumb.png"
+}

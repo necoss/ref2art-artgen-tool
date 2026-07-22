@@ -1,0 +1,10 @@
+{
+  "id": "pixel-city",
+  "name": "Мир вокруг",
+  "description": "Depressing dull monochromatic city street — grey, cloudy, trash, cold cinematic light, oppressive solitary mood. 16:9.",
+  "stylePrompt": "Modern high-resolution pixel art, 2.5D, depressing dull monochromatic city street, grey desaturated colors, cloudy, trash on the ground, cold cinematic lighting, oppressive atmosphere, depth of field, moody, highly detailed, solitary mood. Unreal Engine 5 render style applied to pixel art.",
+  "size": "1536x1024",
+  "lockScene": true,
+  "defaultSubject": "Empty city street, solitary mood, cloudy grey sky, trash on the asphalt",
+  "thumb": "thumb.png"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "pixel-dream",
+  "name": "Мир снов",
+  "description": "Surreal dream: asphalt cracking open into a neon-pink sunset sky and skyscrapers below — character falling into the sky. 16:9.",
+  "stylePrompt": "Modern high-resolution pixel art, surrealism, grey city asphalt pavement cracking and shattering into pieces, underneath the broken pavement is a vast vibrant neon-pink sunset sky and towering skyscrapers, character falling into the sky, extreme contrast, vivid colors, cinematic lighting, dramatic angle. Unreal Engine 5 render style applied to pixel art.",
+  "size": "1536x1024",
+  "lockScene": true,
+  "defaultSubject": "Character falling through shattered asphalt into the neon-pink sky city below, dramatic low angle",
+  "thumb": "thumb.png"
+}

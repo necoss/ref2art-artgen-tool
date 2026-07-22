@@ -1,0 +1,9 @@
+{
+  "id": "pixel-cinematic",
+  "name": "Pixel Cinematic",
+  "description": "Base look: modern hi-res pixel art, 2.5D, cinematic lighting, extreme DoF, Unreal Engine 5 post feel on pixel art.",
+  "stylePrompt": "Style: modern high-resolution pixel art, 2.5D, cinematic lighting, extreme depth of field, dramatic shadows, highly detailed, atmospheric, moody, post-processing, Unreal Engine 5 render style applied to pixel art. Keep crisp pixel structure while preserving cinematic lighting and depth.",
+  "size": "1536x1024",
+  "defaultSubject": "",
+  "thumb": "thumb.png"
+}
